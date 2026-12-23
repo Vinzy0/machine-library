@@ -1,0 +1,9 @@
+<resources>
+    <color name="window">#E3E8EB</color>
+    <color name="launcher_bg">#27323A</color>
+    <style name="Theme.MachineLibrary" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/window</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
